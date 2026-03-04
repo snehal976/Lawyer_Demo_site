@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | ZOROtes</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <script src="js/layout.js" defer></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+    <div id="navbar-placeholder"></div>
+
+    <main>
+        <div class="bg-legal-light py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-16 animate-on-scroll">
+                    <h1 class="text-5xl font-serif font-bold text-legal-dark mb-4">Our Practice Areas</h1>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-lg">Comprehensive legal solutions tailored to your needs. Click on any service below to view details and required documents.</p>
+                    <div class="w-24 h-1 bg-legal-gold mx-auto mt-8"></div>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- 1. Divorce -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('divorce')">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1632163486259-33b680c65507?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="heart-handshake" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Divorce & Family</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Handling sensitive matters like mutual consent divorce, alimony, child custody and domestic violence cases.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 2. Criminal -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('criminal')" style="transition-delay: 0.1s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1589578527966-fdac0f44566c?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="gavel" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Criminal Defense</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Rigorous defense for bail matters, FIR quashing, IPC offenses, and white-collar criminal trials.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 3. Property -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('property')" style="transition-delay: 0.2s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="home" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Property Disputes</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Expert resolution for land disputes, tenant eviction, property partition, and documentation.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 4. Corporate -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('corporate')">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="briefcase" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Corporate Law</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Contract drafting, mergers & acquisitions, startup advisory, and regulatory compliance.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 5. Civil -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('civil')" style="transition-delay: 0.1s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="file-text" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Civil Litigation</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Recovery suits, injunctions, specific performance, and other civil remedies in all courts.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 6. Cheque Bounce (New) -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('cheque')" style="transition-delay: 0.2s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="banknote" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Cheque Bounce</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Specialized handling of Section 138 NI Act cases for fast recovery or defense.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 7. Cyber Crime (New) -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('cyber')">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="lock" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Cyber Crime</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Legal remedies for online fraud, hacking, data theft, and social media harassment.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 8. Consumer (New) -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('consumer')" style="transition-delay: 0.1s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f7a07d?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="shopping-bag" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">Consumer Law</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Filing complaints against unfair trade practices and deficiency in services.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+
+                    <!-- 9. IPR (New) -->
+                    <div class="service-card bg-white rounded-lg shadow-md overflow-hidden group cursor-pointer animate-on-scroll" onclick="openServiceModal('ipr')" style="transition-delay: 0.2s;">
+                        <div class="h-56 bg-gray-200 overflow-hidden relative">
+                            <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                            <div class="absolute bottom-4 left-4 text-white">
+                                <i data-lucide="copyright" class="h-8 w-8 mb-2 text-legal-gold"></i>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-legal-dark mb-3 font-serif">IPR & Patents</h3>
+                            <p class="text-gray-600 text-sm mb-6 leading-relaxed">Trademark registration, copyright infringement suits, and patent filing.</p>
+                            <span class="text-legal-gold font-bold text-sm uppercase tracking-wide group-hover:underline">View Requirements &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal (Reusable) -->
+    <div id="service-modal" class="fixed inset-0 z-50 hidden">
+        <div class="absolute inset-0 modal-overlay" onclick="closeServiceModal()"></div>
+        <div class="absolute inset-0 flex items-center justify-center pointer-events-none p-4">
+            <div class="bg-white rounded-lg shadow-2xl w-full max-w-xl max-h-[90vh] overflow-y-auto pointer-events-auto transform transition-all scale-100">
+                <div class="bg-white border-b border-gray-100 px-6 py-4 flex justify-between items-center sticky top-0 z-10">
+                    <h3 id="modal-title" class="text-xl font-serif font-bold text-legal-dark">Service Details</h3>
+                    <button onclick="closeServiceModal()" class="text-gray-400 hover:text-red-500 transition"><i data-lucide="x" class="h-6 w-6"></i></button>
+                </div>
+                <div class="p-6">
+                    <div class="mb-6">
+                        <h4 class="text-sm font-bold text-legal-gold uppercase tracking-wider mb-2">About this Service</h4>
+                        <p id="modal-desc" class="text-gray-700 leading-relaxed text-base"></p>
+                    </div>
+                    <div class="mb-8">
+                        <h4 class="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3">Required Documents</h4>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <ul id="modal-docs" class="list-disc list-inside text-sm text-gray-600 space-y-2 marker:text-legal-gold"></ul>
+                        </div>
+                    </div>
+                    <div class="bg-legal-dark rounded-xl p-6 text-white shadow-lg">
+                        <div class="flex items-center mb-4 border-b border-gray-700 pb-4">
+                            <div class="bg-legal-gold p-2 rounded-full mr-3 text-white"><i data-lucide="message-circle" class="h-5 w-5"></i></div>
+                            <div>
+                                <h4 class="text-lg font-bold">Enquire Now</h4>
+                                <p class="text-xs text-gray-400">Connect directly on WhatsApp</p>
+                            </div>
+                        </div>
+                        <form id="whatsapp-form" onsubmit="sendToWhatsApp(event)" class="space-y-4">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Name</label>
+                                    <input type="text" id="wa-name" required class="w-full bg-gray-800 border border-gray-700 text-white p-2 rounded focus:border-legal-gold outline-none transition" placeholder="Your Name">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Phone</label>
+                                    <input type="tel" id="wa-phone" required class="w-full bg-gray-800 border border-gray-700 text-white p-2 rounded focus:border-legal-gold outline-none transition" placeholder="Mobile No.">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold uppercase text-gray-500 mb-1">Message</label>
+                                <textarea id="wa-msg" class="w-full bg-gray-800 border border-gray-700 text-white p-2 rounded focus:border-legal-gold outline-none h-20 transition" placeholder="I would like to enquire about..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg flex items-center justify-center transition shadow-md transform hover:scale-[1.02]">
+                                <span class="mr-2">Send Message</span>
+                                <i data-lucide="send" class="h-4 w-4"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+              <!-- Contact Icons Section -->
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+            <div class="chat-widget" id="chatWidget">
+            
+            <div class="chat-options">
+                <a href="https://wa.me/911234567890" target="_blank" class="chat-btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="tel:+911234567890" class="chat-btn btn-call">
+                    <i class="fas fa-phone-alt"></i> Call
+                </a>
+            </div>
+
+            <button class="chat-trigger" onclick="toggleChat()">
+                <i class="fas fa-comments"></i> 
+            </button>
+
+        </div>
+
+
+    
+    <div id="footer-placeholder"></div>
+</body>
+</html>

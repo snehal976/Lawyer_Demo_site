@@ -1,0 +1,62 @@
+
+<nav class="bg-legal-dark text-white sticky top-0 z-40 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20 items-center">
+            
+            <!-- Logo -->
+            <a href="index.html" class="flex-shrink-0 flex items-center cursor-pointer">
+                <i data-lucide="scale" class="h-8 w-8 text-legal-gold mr-2"></i>
+                <div>
+                    <span class="font-serif text-2xl font-bold tracking-wide block leading-none">ZORO</span>
+                    <span class="text-xs text-gray-400 tracking-widest uppercase">Legal Advocates</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="nav-link hover:text-legal-gold transition">Home</a>
+                <a href="about.html" class="nav-link hover:text-legal-gold transition">About</a>
+                
+                <!-- Services Dropdown -->
+                <div class="relative group">
+                    <a href="services.html" class="nav-link hover:text-legal-gold transition flex items-center">
+                        Services <i data-lucide="chevron-down" class="ml-1 h-4 w-4"></i>
+                    </a>
+                    <div class="absolute left-0 mt-2 w-56 bg-white text-gray-800 shadow-xl rounded-md overflow-hidden hidden group-hover:block transition-all duration-200 border-t-4 border-legal-gold">
+                        <a href="services.html#divorce" class="block px-4 py-3 hover:bg-gray-100 text-sm">Divorce & Family Law</a>
+                        <a href="services.html#criminal" class="block px-4 py-3 hover:bg-gray-100 text-sm">Criminal Defense</a>
+                        <a href="services.html#property" class="block px-4 py-3 hover:bg-gray-100 text-sm">Property & Real Estate</a>
+                        <a href="services.html#corporate" class="block px-4 py-3 hover:bg-gray-100 text-sm">Corporate Law</a>
+                        <a href="services.html#civil" class="block px-4 py-3 hover:bg-gray-100 text-sm">Civil Litigation</a>
+                        <div class="border-t border-gray-100">
+                            <a href="services.html" class="block w-full text-left px-4 py-3 text-legal-gold font-bold text-xs hover:bg-gray-50 uppercase tracking-wide">View All Services</a>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="gallery.html" class="nav-link hover:text-legal-gold transition">Gallery</a>
+                <a href="blog.html" class="nav-link hover:text-legal-gold transition">Blog</a>
+                <a href="contact.html" class="bg-legal-gold hover:bg-yellow-600 text-white px-5 py-2 rounded-sm font-semibold transition shadow-md">Contact Us</a>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden flex items-center">
+                <button onclick="toggleMobileMenu()" class="text-white hover:text-legal-gold focus:outline-none">
+                    <i data-lucide="menu" class="h-8 w-8"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Panel -->
+    <div id="mobile-menu" class="hidden md:hidden bg-legal-blue border-t border-gray-700">
+        <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+            <a href="index.html" class="block w-full text-left px-3 py-2 text-base font-medium hover:bg-legal-dark hover:text-legal-gold rounded">Home</a>
+            <a href="about.html" class="block w-full text-left px-3 py-2 text-base font-medium hover:bg-legal-dark hover:text-legal-gold rounded">About</a>
+            <a href="services.html" class="block w-full text-left px-3 py-2 text-base font-medium hover:bg-legal-dark hover:text-legal-gold rounded">Services</a>
+            <a href="gallery.html" class="block w-full text-left px-3 py-2 text-base font-medium hover:bg-legal-dark hover:text-legal-gold rounded">Gallery</a>
+            <a href="blog.html" class="block w-full text-left px-3 py-2 text-base font-medium hover:bg-legal-dark hover:text-legal-gold rounded">Blog</a>
+            <a href="contact.html" class="block w-full text-left px-3 py-2 text-base font-medium text-legal-gold font-bold rounded">Contact</a>
+        </div>
+    </div>
+</nav>

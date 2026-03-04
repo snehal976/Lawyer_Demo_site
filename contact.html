@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | ZORO
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <script src="js/layout.js" defer></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+    <div id="navbar-placeholder"></div>
+
+   
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-legal-gold selection:text-white">
+
+
+    <!-- Main Content with Blobs & Glass Card -->
+    <div class="relative overflow-hidden min-h-screen py-12 md:py-20">
+        
+        <!-- Animated Blobs (Reference Style) -->
+        <!-- Blob 1: Gold/Yellow Tint -->
+        <div class="blob w-[500px] h-[500px] bg-yellow-100 rounded-full top-[-100px] left-[-100px] mix-blend-multiply animate-blob"></div>
+        <!-- Blob 2: Slate/Blue Tint -->
+        <div class="blob w-[500px] h-[500px] bg-slate-200 rounded-full bottom-[-50px] right-[-100px] mix-blend-multiply animate-blob" style="animation-delay: 2s"></div>
+        <!-- Blob 3: Gold Light -->
+        <div class="blob w-[300px] h-[300px] bg-amber-50 rounded-full top-[30%] right-[20%] mix-blend-multiply animate-blob" style="animation-delay: 4s"></div>
+
+        <div class="container mx-auto px-4 md:px-6 relative z-10">
+            
+            <!-- Page Header -->
+            <div class="text-center mb-12 fade-in-up">
+                <h1 class="text-4xl md:text-5xl font-bold text-legal-dark mb-4">Contact <span class="text-gradient-gold">Us</span></h1>
+                <p class="text-gray-600 max-w-xl mx-auto text-lg">Committed to excellence in legal representation. We are ready to listen.</p>
+            </div>
+
+            <!-- Glass Card Container (Split Layout) -->
+            <div class="glass-card rounded-3xl overflow-hidden flex flex-col lg:flex-row max-w-6xl mx-auto fade-in-up delay-100">
+                
+                <!-- Left Column: Info Panel (Dark Theme) -->
+                <div class="lg:w-1/3 bg-legal-dark text-white p-10 md:p-12 flex flex-col justify-between relative overflow-hidden">
+                    <!-- Texture Overlay -->
+                    <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+                    <!-- Gradient Overlay -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-legal-dark to-slate-900 opacity-90 z-0"></div>
+
+                    <div class="relative z-10">
+                        <h3 class="text-2xl font-bold mb-2 font-heading text-legal-gold">Get in Touch</h3>
+                        <p class="mb-10 text-gray-400 font-light">Visit our chambers or contact us directly for a confidential consultation.</p>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-legal-gold shrink-0">
+                                    <i class="fas fa-map-marker-alt text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Our Chambers</h4>
+                                    <p class="text-gray-400 text-sm font-light leading-relaxed">Office No. 101, Legal Towers,<br>High Court Road, Bangalore, Karnataka - 560001</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-legal-gold shrink-0">
+                                    <i class="fas fa-phone-alt text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Phone</h4>
+                                    <p class="text-gray-400 text-sm font-light">+91 98765 43210</p>
+                                    <p class="text-gray-500 text-xs mt-1">Mon - Sat, 9am - 7pm</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-legal-gold shrink-0">
+                                    <i class="fas fa-envelope text-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-white mb-1">Email</h4>
+                                    <p class="text-gray-400 text-sm font-light">contact@ZORO
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="relative z-10 mt-12 flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-legal-gold hover:text-white transition text-gray-400 border border-white/10">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-legal-gold hover:text-white transition text-gray-400 border border-white/10">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-legal-gold hover:text-white transition text-gray-400 border border-white/10">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Form (Light Theme) -->
+                <div class="lg:w-2/3 p-10 md:p-14 bg-white/50">
+                    <form onsubmit="event.preventDefault(); showSuccess();">
+                        <div class="flex justify-between items-center mb-8">
+                            <h3 class="text-2xl font-bold text-legal-dark font-heading">Send a Message</h3>
+                            <i class="fas fa-scale-balanced text-4xl text-legal-gold/20"></i>
+                        </div>
+
+                        
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">First Name</label>
+                                <input type="text" required class="form-input w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-gray-700" placeholder="Name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Last Name</label>
+                                <input type="text" required class="form-input w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-gray-700" placeholder="Surname">
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                                <input type="email" required class="form-input w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-gray-700" placeholder="@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Legal Matter</label>
+                                <select class="form-input w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-gray-700 cursor-pointer">
+                                    <option>General Enquiry</option>
+                                    <option>Divorce Consultation</option>
+                                    <option>Property Dispute</option>
+                                    <option>Corporate Law</option>
+                                    <option>Criminal Defense</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-8">
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Case Description</label>
+                            <textarea rows="4" class="form-input w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl outline-none text-gray-700 resize-none" placeholder="Briefly describe your situation..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full md:w-auto bg-gradient-to-r from-legal-dark to-slate-800 text-white font-bold py-3.5 px-10 rounded-xl hover:shadow-lg hover:shadow-slate-500/30 transition transform hover:-translate-y-1 btn-submit">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+             <!-- Contact Icons Section -->
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+            <div class="chat-widget" id="chatWidget">
+            
+            <div class="chat-options">
+                <a href="https://wa.me/911234567890target="_blank" class="chat-btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="tel:+911234567890class="chat-btn btn-call">
+                    <i class="fas fa-phone-alt"></i> Call
+                </a>
+            </div>
+
+            <button class="chat-trigger" onclick="toggleChat()">
+                <i class="fas fa-comments"></i> 
+            </button>
+
+        </div>
+
+
+    <div id="footer-placeholder"></div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZOROtes | Expert Legal Counsel</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+    <script src="js/layout.js" defer></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans leading-relaxed">
+    <div id="navbar-placeholder"></div>
+
+    <main>
+        <!-- Hero Section with Parallax -->
+        <div class="relative h-screen flex items-center justify-center overflow-hidden hero-parallax" 
+             style="background-image: url('image/bg.jpg');">>
+            
+            <div class="absolute inset-0 bg-gradient-to-b from-black/80 to-legal-dark/90 z-10"></div>
+            
+            <div class="relative z-20 text-center px-4 max-w-5xl">
+                <div class="inline-block border-b border-legal-gold mb-6 pb-2 text-reveal animate-on-scroll">
+                    <p class="text-legal-gold font-bold tracking-[0.3em] uppercase text-sm md:text-base">Justice • Integrity • Excellence</p>
+                </div>
+                
+                <h1 class="text-5xl md:text-7xl font-serif font-bold mb-8 leading-tight text-white animate-on-scroll delay-100">
+                    Expert Legal Counsel <br> 
+                    <span class="text-gradient-gold">You Can Trust</span>
+                </h1>
+                
+                <p class="text-xl md:text-2xl text-gray-300 mb-12 font-light max-w-3xl mx-auto animate-on-scroll delay-200">
+                    Dedicated advocacy and strategic solutions for your most complex legal challenges in High Court and Supreme Court.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row justify-center gap-6 animate-on-scroll delay-300">
+                    <a href="contact.html" class="btn-premium px-10 py-4 rounded-sm font-bold text-lg uppercase tracking-wide shadow-lg">Book Consultation</a>
+                    <a href="services.html" class="border border-white/30 bg-white/5 backdrop-blur-sm hover:bg-white hover:text-legal-dark text-white px-10 py-4 rounded-sm font-bold text-lg transition uppercase tracking-wide">Practice Areas</a>
+                </div>
+            </div>
+
+
+
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 text-white/50 animate-bounce z-20">
+                <i data-lucide="chevron-down" class="h-8 w-8"></i>
+            </div>
+        </div>
+            <!-- Sliding Circle Icons Section with Auto-Slide logic -->
+             
+            <section class="py-16 relative section-bg-image overflow-hidden" style="background-image: linear-gradient(rgba(255, 255, 255, 0.94), rgba(255, 255, 255, 0.94)), url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=1920&q=80');">
+                <div class="max-w-7xl mx-auto px-4 relative z-10">
+                    <div class="text-center mb-12">
+                        <h2 class="text-2xl md:text-3xl font-bold font-serif text-black uppercase tracking-widest">Expertise Areas</h2>
+                        <div class="w-16 h-1 bg-yellow-gold mx-auto mt-3"></div>
+                    </div>
+                    
+                    <!-- Container for auto-sliding -->
+                    <div id="service-slider" class="flex overflow-x-auto gap-8 pb-8 no-scrollbar">
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Corporate Law')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-building text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">Corporate</span>
+                        </div>
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Family Matters')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1591115765373-520b7a2d7a59?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-users text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">Family</span>
+                        </div>
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Criminal Litigation')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-gavel text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">Criminal</span>
+                        </div>
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Real Estate')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-home text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">Property</span>
+                        </div>
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Intellectual Property')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-lightbulb text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">IP Rights</span>
+                        </div>
+                        <div class="service-circle-item text-center cursor-pointer" onclick="showServiceDetail('Civil Matters')">
+                            <div class="circle-icon rounded-full flex items-center justify-center mx-auto mb-4 text-white shadow-xl" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=300&q=80');">
+                                <i class="fas fa-scale-balanced text-3xl"></i>
+                            </div>
+                            <span class="text-[11px] font-bold uppercase tracking-widest text-black">Civil Law</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+                <!-- Contact Icons Section -->
+                <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+            <div class="chat-widget" id="chatWidget">
+            
+            <div class="chat-options">
+                <a href="https://wa.me/911234567890" target="_blank" class="chat-btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="tel:+911234567890" class="chat-btn btn-call">
+                    <i class="fas fa-phone-alt"></i> Call
+                </a>
+            </div>
+
+            <button class="chat-trigger" onclick="toggleChat()">
+                <i class="fas fa-comments"></i> 
+            </button>
+
+        </div>
+
+
+    <div id="footer-placeholder"></div>
+</body>
+</html>
